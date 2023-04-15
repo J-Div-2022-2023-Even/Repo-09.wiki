@@ -45,6 +45,11 @@ Now, it’s time to bring the servo in the picture.
 Take, the servo horn and fix it on top of the servo head using the self-threading screw given in the servo accessories.
 Make sure, that the servo horn is at 0(degree).
 Now in the slot given on the left wall, attach the servo using M2 bolts of 12mm length and M2 nuts.
+A servo, short for "servomechanism," is a type of electromechanical device that is commonly used in a variety of applications to control the position, velocity, and acceleration of a mechanism. Servos typically consist of a small motor, a feedback mechanism, and a control circuit.
+
+The motor is typically a DC motor or a brushless motor, and is connected to a gear train that provides torque and speed amplification. The feedback mechanism is usually a potentiometer or an optical encoder, which provides information about the position or speed of the output shaft of the motor. The control circuit receives this feedback signal and compares it to the desired position or velocity of the output shaft, and adjusts the motor accordingly to maintain the desired output.
+
+Servos are commonly used in robotics, model airplanes, and other applications where precise control of motion is necessary. They are also used in industrial automation, such as in CNC machines and factory equipment. The precise control provided by servos allows for accurate and repeatable movements, making them an essential component in many modern machines and devices.
 
 ## 5. Completing the Trapper
 ![](https://content.instructables.com/FAL/MRP2/JM0V080U/FALMRP2JM0V080U.jpg?auto=webp&frame=1&fit=bounds&md=a202d9dda7a19d31e4e2b23c71d830c8)![](https://content.instructables.com/FDS/NY0U/JM0V080S/FDSNY0UJM0V080S.jpg?auto=webp&frame=1&fit=bounds&md=2cb43c8cdc4ab9a96a465e2b531ddd51)![](https://content.instructables.com/F6P/PS7M/JM0V080R/F6PPS7MJM0V080R.jpg?auto=webp&frame=1&fit=bounds&md=5ce4f2cd9ee454a3b211adec9e945e14)![](https://content.instructables.com/F0L/SQYF/JM0V080Q/F0LSQYFJM0V080Q.jpg?auto=webp&frame=1&fit=bounds&md=67a269899494a1a9a9462dd36115ee52)
