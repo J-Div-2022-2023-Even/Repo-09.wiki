@@ -37,6 +37,8 @@ Similarly, take the right wall and attach it to the base and back wall using bol
 ## 3. Attaching the IR Sensor
 ![](https://content.instructables.com/F5H/62GZ/JM0V080X/F5H62GZJM0V080X.jpg?auto=webp&frame=1&fit=bounds&md=9a4586a5426039da49d5ac8d56eec14b)
 Take the IR Sensor and with the help of double-sided tape, attach it to the left wall.
+An IR sensor is an electronic device that detects infrared radiation, which is a type of light that is not visible to the human eye. It works by emitting an infrared signal and then detecting the signal that is reflected back. IR sensors are commonly used in automation, robotics, home security systems, and environmental monitoring systems to detect the presence of objects and measure various parameters.
+
 ## Step 4: Attaching the Servo
 ![](https://content.instructables.com/F3B/6VKK/JM0V080V/F3B6VKKJM0V080V.jpg?auto=webp&frame=1&fit=bounds&md=f7f7196da03eddf6556322fc1f404659)
 Now, it’s time to bring the servo in the picture.
