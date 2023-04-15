@@ -1,6 +1,6 @@
 # Engineering exploration
 ## Team 9: Introduction
-|Sl no|Student name|USN|Roll no.|Ph no|
+|Sl no|Student name|USN|Roll no.|Ph no.|
 |-----|------------|---|--------|-----|
 |1|Shivyogi Bendigerimath|01FE22BCS108|1026|6361277321|
 |2|Amith Abbigeri|01FE22BCS116|1033||
