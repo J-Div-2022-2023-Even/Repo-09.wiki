@@ -53,11 +53,12 @@ Servos are commonly used in robotics, model airplanes, and other applications wh
 
 ## 5. Completing the Trapper
 ![](https://content.instructables.com/FAL/MRP2/JM0V080U/FALMRP2JM0V080U.jpg?auto=webp&frame=1&fit=bounds&md=a202d9dda7a19d31e4e2b23c71d830c8)![](https://content.instructables.com/FDS/NY0U/JM0V080S/FDSNY0UJM0V080S.jpg?auto=webp&frame=1&fit=bounds&md=2cb43c8cdc4ab9a96a465e2b531ddd51)![](https://content.instructables.com/F6P/PS7M/JM0V080R/F6PPS7MJM0V080R.jpg?auto=webp&frame=1&fit=bounds&md=5ce4f2cd9ee454a3b211adec9e945e14)![](https://content.instructables.com/F0L/SQYF/JM0V080Q/F0LSQYFJM0V080Q.jpg?auto=webp&frame=1&fit=bounds&md=67a269899494a1a9a9462dd36115ee52)
-Next, take the upper wall and fix it on the top using M3 bolts and nuts.
-Now its time to close the trapper.
-For that, take the door and insert it into the gaps of the side walls.
-Now, to fix this door, we have used a small strip i.e piece G which is glued to the walls.
-You can even decorate the trapper if you want.
+In this scenario, we are assembling a trapper, which is a device used to catch animals without harming them. We have reached the stage where we need to close the trapper.
+To close the trapper, we first need to take the upper wall and fix it on the top of the trapper using M3 bolts and nuts. This will provide additional stability to the trapper and prevent it from collapsing or moving around during use.
+Next, we need to take the door and insert it into the gaps of the side walls. These gaps are designed to fit the door perfectly, ensuring that it stays in place once it is inserted.
+To fix the door in place, we have used a small strip of material labeled as "G". This strip is glued to the walls on both sides of the door, providing additional support and holding the door securely in place. This ensures that animals cannot escape from the trapper once they are caught.
+Once the door is securely in place, we can proceed to decorate the trapper if desired. Adding decorative elements can make the trapper look more attractive and appealing, which can be useful if it is going to be used in a public space or area.
+Overall, assembling a trapper requires careful attention to detail and precision. By following the instructions closely and ensuring that all components are properly installed, we can create a device that is effective at catching animals without causing harm or injury.
 
 ## 6. Logic
 In this scenario, there is a trapper designed to catch rats. The trapper consists of a door that is held above the ground level by a support mechanism connected to a servo motor. The servo motor is controlled by an IR sensor, which detects the presence of a rat inside the trapper.
