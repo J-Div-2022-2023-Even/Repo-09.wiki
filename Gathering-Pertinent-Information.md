@@ -1,13 +1,86 @@
 # Automatic Rat Trapper
+
 ## Introduction
-Rats! The single most annoying creatures in every household! They nibble away anything and everything that comes their way, destroying precious furniture, clothes, bags; you name it! Only if there was a way to take care of them once and for all! Well, guess what! Your prayers have been answered! With the help of evive, an IR sensor, a computer program, and little DIYing, you can now make a simple yet smart DIY rat trap of your own that no rat can escape! *evil laughter*Put on your sneaky scientist cap and get to work on your mission right away!
-## Things we need.
+Rats are a common pest that can cause significant damage to homes and businesses. In addition to the structural damage they can cause, rats are known carriers of diseases such as salmonella and leptospirosis. For this reason, rat trapping is an important part of pest control. The purpose of this project is to explore different methods of rat trapping and evaluate their effectiveness. In this report, we will first provide background information on the importance of rat trapping. We will then outline the methods we used to trap rats and present our findings. Finally, we will discuss the implications of our results and offer recommendations for future research.
+
+## Importance 
+Rat infestations are a common problem in homes and businesses around the world. Rats not only cause structural damage to buildings but also pose a significant health risk to humans. Traditional rat control methods, such as manual trapping, can be time-consuming and ineffective. As a result, there is a growing interest in using rat-catching bots to control rat populations. The purpose of this project is to explore the importance of rat-catching bots and evaluate their effectiveness in controlling rat infestations.
+
+In this report, we will first provide background information on the problems caused by rat infestations. We will then discuss the advantages and limitations of traditional rat control methods and introduce the concept of rat catching bots. Next, we will examine the effectiveness of rat catching bots by reviewing current research and conducting our own experiments. Finally, we will discuss the implications of our results and offer recommendations for future research.
+
+## 1.Things needed.
 ![](https://content.instructables.com/FCH/BX2U/JM0V0812/FCHBX2UJM0V0812.jpg?auto=webp&frame=1&fit=bounds&md=9d4e6a41d0f47e03d1fcdc4857e60150)
-
-revive
-
+evive
+[ IR Sensor](https://thestempedia.com/shop/sensor/ir-sensor/)
+[ Micro Servo and it's accessories.](https://thestempedia.com/shop/actuator/sg90-micro-servo-motor/)
 M3 bolts of 12 mm length x 14
 M3 nuts x 14
 M2 bolts of 12 mm length x 2
 M2 nuts x 2
 Thick Cardboard
+
+## 2. Assembling the Box
+![](https://content.instructables.com/FEL/TYKV/JM0V080Y/FELTYKVJM0V080Y.jpg?auto=webp&frame=1&fit=bounds&md=3faf66119c00875467008e240aa1c5be)![](https://content.instructables.com/FPR/P79A/JM0V0810/FPRP79AJM0V0810.jpg?auto=webp&frame=1&fit=bounds&md=454722dd4f3ea2d87a67ebf77df3f825)![](https://content.instructables.com/FAX/3Z6N/JM0V080Z/FAX3Z6NJM0V080Z.jpg?auto=webp&frame=1&fit=bounds&md=71308fa73b01f3c958baf2ba0fd76657)![](https://content.instructables.com/FEL/TYKV/JM0V080Y/FELTYKVJM0V080Y.jpg?auto=webp&frame=1&fit=bounds&md=3faf66119c00875467008e240aa1c5be)
+Take the base plate, i.e piece A and attach the left wall i.e piece B to it using M3 bolts of 12mm length and M3 nuts.
+For making Automatic Rat Trapper, you need to have the cutouts of the following dimensions from the cardboard.
+A = 13.5 cm x 9 cm
+B = 14.5 cm x 10 cm
+C = 9 cm x 9 cm
+D = 14.5 cm x 10 cm
+E = 9 cm x 10 cm
+F = 9 cm x 1.5 cm
+Make a slot of the size of the micro servo in piece B.
+Also, make slots of 0.5 cm thickness leaving 0.5 cm.
+Next, take the back wall which is piece C and attach it to the left wall and the base using M3 bolts and nuts.
+Similarly, take the right wall and attach it to the base and back wall using bolts and nuts.
+
+## 3. Attaching the IR Sensor
+![](https://content.instructables.com/F5H/62GZ/JM0V080X/F5H62GZJM0V080X.jpg?auto=webp&frame=1&fit=bounds&md=9a4586a5426039da49d5ac8d56eec14b)
+Take the IR Sensor and with the help of double-sided tape, attach it to the left wall.
+## Step 4: Attaching the Servo
+![](https://content.instructables.com/F3B/6VKK/JM0V080V/F3B6VKKJM0V080V.jpg?auto=webp&frame=1&fit=bounds&md=f7f7196da03eddf6556322fc1f404659)
+Now, it’s time to bring the servo in the picture.
+Take, the servo horn and fix it on top of the servo head using the self-threading screw given in the servo accessories.
+Make sure, that the servo horn is at 0(degree).
+Now in the slot given on the left wall, attach the servo using M2 bolts of 12mm length and M2 nuts.
+
+## 5. Completing the Trapper
+![](https://content.instructables.com/FAL/MRP2/JM0V080U/FALMRP2JM0V080U.jpg?auto=webp&frame=1&fit=bounds&md=a202d9dda7a19d31e4e2b23c71d830c8)![](https://content.instructables.com/FDS/NY0U/JM0V080S/FDSNY0UJM0V080S.jpg?auto=webp&frame=1&fit=bounds&md=2cb43c8cdc4ab9a96a465e2b531ddd51)![](https://content.instructables.com/F6P/PS7M/JM0V080R/F6PPS7MJM0V080R.jpg?auto=webp&frame=1&fit=bounds&md=5ce4f2cd9ee454a3b211adec9e945e14)![](https://content.instructables.com/F0L/SQYF/JM0V080Q/F0LSQYFJM0V080Q.jpg?auto=webp&frame=1&fit=bounds&md=67a269899494a1a9a9462dd36115ee52)
+Next, take the upper wall and fix it on the top using M3 bolts and nuts.
+Now its time to close the trapper.
+For that, take the door and insert it into the gaps of the side walls.
+Now, to fix this door, we have used a small strip i.e piece G which is glued to the walls.
+You can even decorate the trapper if you want.
+
+## 6. Logic
+Here, the servo horn is at 0 degrees, thus holds the door above the ground level.
+As soon as the rat gets in the trapper, the IR Sensor detects it's present, and thus the servo rotates at 180 degrees. As soon as it rotates, the support below the door moves and the door closes.
+You can again open the door by resetting the servo angle and placing servo horn below the door.
+
+## 7. Circuitry
+![](https://content.instructables.com/FKU/G3JC/JM0V07V1/FKUG3JCJM0V07V1.png?auto=webp&frame=1&width=1024&fit=bounds&md=7b108b51538e6e34e9b0f963a0b9c3f0)
+Two connections are to be made:
+Servo Motor:
+It will give support at the base of the door, thus preventing it from closing.
+The motor wires to S1.
+IR Sensor: Will detect the rat.
+VCC - 5V
+GND - GND
+OUT - Digital Pin 8
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
