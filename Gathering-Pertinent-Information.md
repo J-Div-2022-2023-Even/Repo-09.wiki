@@ -1,4 +1,4 @@
-# Automatic Rat Trapper
+# AUTOMATIC RAT TRAPPER BOT
 
 ## Introduction
 Rats are a common pest that can cause significant damage to homes and businesses. In addition to the structural damage they can cause, rats are known carriers of diseases such as salmonella and leptospirosis. For this reason, rat trapping is an important part of pest control. The purpose of this project is to explore different methods of rat trapping and evaluate their effectiveness. In this report, we will first provide background information on the importance of rat trapping. We will then outline the methods we used to trap rats and present our findings. Finally, we will discuss the implications of our results and offer recommendations for future research.
