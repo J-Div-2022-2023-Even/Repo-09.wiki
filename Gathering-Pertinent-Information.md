@@ -60,9 +60,11 @@ Now, to fix this door, we have used a small strip i.e piece G which is glued to 
 You can even decorate the trapper if you want.
 
 ## 6. Logic
-Here, the servo horn is at 0 degrees, thus holds the door above the ground level.
-As soon as the rat gets in the trapper, the IR Sensor detects it's present, and thus the servo rotates at 180 degrees. As soon as it rotates, the support below the door moves and the door closes.
-You can again open the door by resetting the servo angle and placing servo horn below the door.
+In this scenario, there is a trapper designed to catch rats. The trapper consists of a door that is held above the ground level by a support mechanism connected to a servo motor. The servo motor is controlled by an IR sensor, which detects the presence of a rat inside the trapper.
+
+When the servo motor is in its initial position, the servo horn is at 0 degrees, which holds the door above the ground level. As soon as the IR sensor detects the presence of a rat inside the trapper, it sends a signal to the servo motor to rotate at 180 degrees. This rotation of the servo motor causes the support mechanism below the door to move, and the door closes.
+Once the door is closed, the rat is trapped inside the trapper. To reset the trapper, the servo angle needs to be reset, and the servo horn needs to be placed below the door. This will ensure that the door is held above the ground level once again, and the trapper is ready to catch the next rat that enters it.
+Overall, this mechanism provides an efficient and humane way of catching rats without harming them, making it a useful tool for pest control.
 
 ## 7. Circuitry
 ![](https://content.instructables.com/FKU/G3JC/JM0V07V1/FKUG3JCJM0V07V1.png?auto=webp&frame=1&width=1024&fit=bounds&md=7b108b51538e6e34e9b0f963a0b9c3f0)
