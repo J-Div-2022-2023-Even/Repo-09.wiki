@@ -69,14 +69,10 @@ Overall, this mechanism provides an efficient and humane way of catching rats wi
 
 ## 7. Circuitry
 ![](https://content.instructables.com/FKU/G3JC/JM0V07V1/FKUG3JCJM0V07V1.png?auto=webp&frame=1&width=1024&fit=bounds&md=7b108b51538e6e34e9b0f963a0b9c3f0)
-Two connections are to be made:
-Servo Motor:
-It will give support at the base of the door, thus preventing it from closing.
-The motor wires to S1.
-IR Sensor: Will detect the rat.
-VCC - 5V
-GND - GND
-OUT - Digital Pin 8
+In this scenario, we are connecting two components to our system: a servo motor and an IR sensor.
+The servo motor will provide support at the base of the door, preventing it from closing until it is triggered by the IR sensor. To connect the servo motor, we need to connect its wires to S1. This will ensure that the servo motor is connected to the system and ready to provide support to the door.
+The IR sensor will detect the presence of a rat and trigger the servo motor to close the door. To connect the IR sensor, we need to connect its VCC pin to 5V, its GND pin to GND, and its OUT pin to digital pin 8. This will ensure that the IR sensor is properly connected to the system and ready to detect the presence of a rat.
+Overall, connecting components to a system requires careful attention to detail and precision. By following the instructions closely and ensuring that all connections are properly made, we can create a system that is effective and reliable.
 
 ## Working Video
 [Rat trapper from youtube](https://youtu.be/G1TwAcLPc3w)
