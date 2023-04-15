@@ -73,10 +73,10 @@ OUT - Digital Pin 8
 ## Working Video
 [Rat trapper from youtube](https://youtu.be/G1TwAcLPc3w)
 
-### Reffrence
+### Reference
 1.https://www.instructables.com/
 2.https://www.instructables.com/Automatic-Rat-Trapper/
-3.www.youtube.com.
+3.https://www.youtube.com/
 
 
 
