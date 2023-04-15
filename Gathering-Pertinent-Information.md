@@ -8,7 +8,7 @@ Rat infestations are a common problem in homes and businesses around the world. 
 
 In this report, we will first provide background information on the problems caused by rat infestations. We will then discuss the advantages and limitations of traditional rat control methods and introduce the concept of rat catching bots. Next, we will examine the effectiveness of rat catching bots by reviewing current research and conducting our own experiments. Finally, we will discuss the implications of our results and offer recommendations for future research.
 
-## 1.Things needed.
+## 1.Things needed
 ![](https://content.instructables.com/FCH/BX2U/JM0V0812/FCHBX2UJM0V0812.jpg?auto=webp&frame=1&fit=bounds&md=9d4e6a41d0f47e03d1fcdc4857e60150)
 evive
 [ IR Sensor](https://thestempedia.com/shop/sensor/ir-sensor/)
