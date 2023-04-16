@@ -10,9 +10,12 @@ In this report, we will first provide background information on the problems cau
 
 ## 1.Things needed
 ![](https://content.instructables.com/FCH/BX2U/JM0V0812/FCHBX2UJM0V0812.jpg?auto=webp&frame=1&fit=bounds&md=9d4e6a41d0f47e03d1fcdc4857e60150)
-evive
+
+Evie
+
 [ IR Sensor](https://thestempedia.com/shop/sensor/ir-sensor/)
 [ Micro Servo and it's accessories.](https://thestempedia.com/shop/actuator/sg90-micro-servo-motor/)
+
 M3 bolts of 12 mm length x 14
 
 M3 nuts x 14
