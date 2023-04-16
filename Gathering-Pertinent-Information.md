@@ -14,9 +14,13 @@ evive
 [ IR Sensor](https://thestempedia.com/shop/sensor/ir-sensor/)
 [ Micro Servo and it's accessories.](https://thestempedia.com/shop/actuator/sg90-micro-servo-motor/)
 M3 bolts of 12 mm length x 14
+
 M3 nuts x 14
+
 M2 bolts of 12 mm length x 2
+
 M2 nuts x 2
+
 Thick Cardboard
 
 ## 2. Assembling the Box
