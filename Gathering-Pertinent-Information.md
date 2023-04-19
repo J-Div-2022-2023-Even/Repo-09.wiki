@@ -85,15 +85,12 @@ Overall, connecting components to a system requires careful attention to detail 
 #include <Arduino.h>
 #include <Wire.h>
 #include <SoftwareSerial.h>
-
 #include "Servo.h"
 #include "evive.h"
-
 double angle_rad = PI/180.0;
 double angle_deg = 180.0/PI;
 Servo servo_44;
 void setup(){
-    
     pinMode(8,INPUT);
     servo_44.attach(44); // init pin
 }
