@@ -87,10 +87,50 @@ The trapper is constructed using a series of walls, with the door being held in 
 The IR sensor detects the presence of a rat and sends a signal to the servo motor, which rotates to close the door and trap the rat inside. The trapper can be reset by rotating the servo motor back to its initial position, allowing it to be used again.
 Overall, this project is an excellent example of how technology can be used to create humane and effective solutions to real-world problems. By combining a servo motor and an IR sensor, we can create a trapper that is both efficient and ethical, ensuring that animals are treated with respect and care.
 
-## 9. Working Video
+## 9. Arduino Code
+#include <Arduino.h>
+#include <Wire.h>
+#include <SoftwareSerial.h>
+
+#include "Servo.h"
+#include "evive.h"
+
+double angle_rad = PI/180.0;
+double angle_deg = 180.0/PI;
+Servo servo_44;
+
+
+
+void setup(){
+    
+    pinMode(8,INPUT);
+    servo_44.attach(44); // init pin
+}
+
+void loop(){
+    
+    if(digitalRead(8)){
+        servo_44.write(0); // write to servo
+    }else{
+        servo_44.write(180); // write to servo
+    }
+    
+    _loop();
+}
+
+void _delay(float seconds){
+    long endTime = millis() + seconds * 1000;
+    while(millis() < endTime)_loop();
+}
+
+void _loop(){
+    
+}
+
+## 10. Working Video
 [Rat trapper from youtube](https://youtu.be/G1TwAcLPc3w)
 
-### 10. Reference
+### 11. Reference
 1.https://www.instructables.com/
 2.https://www.instructables.com/Automatic-Rat-Trapper/
 3.https://www.youtube.com/
