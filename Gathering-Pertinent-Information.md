@@ -85,15 +85,22 @@ Overall, connecting components to a system requires careful attention to detail 
 #include <Arduino.h>
 #include <Wire.h>
 #include <SoftwareSerial.h>
+
 #include "Servo.h"
 #include "evive.h"
+
 double angle_rad = PI/180.0;
 double angle_deg = 180.0/PI;
 Servo servo_44;
+
+
+
 void setup(){
+    
     pinMode(8,INPUT);
     servo_44.attach(44); // init pin
 }
+
 void loop(){
     
     if(digitalRead(8)){
@@ -104,12 +111,17 @@ void loop(){
     
     _loop();
 }
+
 void _delay(float seconds){
     long endTime = millis() + seconds * 1000;
     while(millis() < endTime)_loop();
 }
+
 void _loop(){
+    
 }
+
+
 
 ## 9. Working Video
 [Rat trapper from youtube](https://youtu.be/G1TwAcLPc3w)
