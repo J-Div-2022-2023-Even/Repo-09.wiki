@@ -81,13 +81,7 @@ The servo motor will provide support at the base of the door, preventing it from
 The IR sensor will detect the presence of a rat and trigger the servo motor to close the door. To connect the IR sensor, we need to connect its VCC pin to 5V, its GND pin to GND, and its OUT pin to digital pin 8. This will ensure that the IR sensor is properly connected to the system and ready to detect the presence of a rat.
 Overall, connecting components to a system requires careful attention to detail and precision. By following the instructions closely and ensuring that all connections are properly made, we can create a system that is effective and reliable.
 
-## 8. Conclusion
-In conclusion, this project involves the construction of a humane animal trapper using a servo motor and an IR sensor. The trapper is designed to catch animals without harming them, making it a safe and ethical solution for dealing with unwanted wildlife.
-The trapper is constructed using a series of walls, with the door being held in place by a strip of material glued to the walls. The servo motor provides support to the base of the door, preventing it from closing until it is triggered by the IR sensor.
-The IR sensor detects the presence of a rat and sends a signal to the servo motor, which rotates to close the door and trap the rat inside. The trapper can be reset by rotating the servo motor back to its initial position, allowing it to be used again.
-Overall, this project is an excellent example of how technology can be used to create humane and effective solutions to real-world problems. By combining a servo motor and an IR sensor, we can create a trapper that is both efficient and ethical, ensuring that animals are treated with respect and care.
-
-## 9. Arduino Code
+## 8. Arduino Code
 #include <Arduino.h>
 #include <Wire.h>
 #include <SoftwareSerial.h>
@@ -98,15 +92,11 @@ Overall, this project is an excellent example of how technology can be used to c
 double angle_rad = PI/180.0;
 double angle_deg = 180.0/PI;
 Servo servo_44;
-
-
-
 void setup(){
     
     pinMode(8,INPUT);
     servo_44.attach(44); // init pin
 }
-
 void loop(){
     
     if(digitalRead(8)){
@@ -117,18 +107,21 @@ void loop(){
     
     _loop();
 }
-
 void _delay(float seconds){
     long endTime = millis() + seconds * 1000;
     while(millis() < endTime)_loop();
 }
-
 void _loop(){
-    
 }
 
-## 10. Working Video
+## 9. Working Video
 [Rat trapper from youtube](https://youtu.be/G1TwAcLPc3w)
+
+## 10. Conclusion
+In conclusion, this project involves the construction of a humane animal trapper using a servo motor and an IR sensor. The trapper is designed to catch animals without harming them, making it a safe and ethical solution for dealing with unwanted wildlife.
+The trapper is constructed using a series of walls, with the door being held in place by a strip of material glued to the walls. The servo motor provides support to the base of the door, preventing it from closing until it is triggered by the IR sensor.
+The IR sensor detects the presence of a rat and sends a signal to the servo motor, which rotates to close the door and trap the rat inside. The trapper can be reset by rotating the servo motor back to its initial position, allowing it to be used again.
+Overall, this project is an excellent example of how technology can be used to create humane and effective solutions to real-world problems. By combining a servo motor and an IR sensor, we can create a trapper that is both efficient and ethical, ensuring that animals are treated with respect and care.
 
 ### 11. Reference
 1.https://www.instructables.com/
